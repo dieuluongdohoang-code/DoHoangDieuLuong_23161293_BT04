@@ -1,0 +1,3 @@
+PyQt5==5.15.11
+PyQt5-Qt5==5.15.18; sys_platform == "darwin"
+PyQt5-Qt5==5.15.2; sys_platform == "win32"
